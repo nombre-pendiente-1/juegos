@@ -1,0 +1,16 @@
+# Solo se versiona el código propio de Next Arc Games (WordPress core, wp-config y uploads viven en Hostinger)
+/*
+!/.gitignore
+!/README.md
+!/wp-content/
+/wp-content/*
+!/wp-content/themes/
+/wp-content/themes/*
+!/wp-content/themes/janssen-base/
+!/wp-content/themes/next-arc-games/
+!/wp-content/plugins/
+/wp-content/plugins/*
+!/wp-content/plugins/next-arc-games-core/
+.DS_Store
+*.sql
+*.log

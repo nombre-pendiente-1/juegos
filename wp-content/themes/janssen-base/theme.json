@@ -1,0 +1,210 @@
+{
+  "$schema": "https://schemas.wp.org/wp/6.6/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "color": {
+      "defaultDuotone": false,
+      "defaultGradients": false,
+      "defaultPalette": false,
+      "palette": [
+        {
+          "color": "#ffffff",
+          "name": "Base",
+          "slug": "base"
+        },
+        {
+          "color": "#f5f5f5",
+          "name": "Surface",
+          "slug": "surface"
+        },
+        {
+          "color": "#666666",
+          "name": "Muted",
+          "slug": "muted"
+        },
+        {
+          "color": "#171717",
+          "name": "Contrast",
+          "slug": "contrast"
+        }
+      ]
+    },
+    "layout": {
+      "contentSize": "44rem",
+      "wideSize": "75rem"
+    },
+    "spacing": {
+      "defaultSpacingSizes": false,
+      "spacingSizes": [
+        {
+          "name": "2X Small",
+          "size": "0.5rem",
+          "slug": "20"
+        },
+        {
+          "name": "X Small",
+          "size": "0.75rem",
+          "slug": "30"
+        },
+        {
+          "name": "Small",
+          "size": "1rem",
+          "slug": "40"
+        },
+        {
+          "name": "Medium",
+          "size": "clamp(1.5rem, 1.25rem + 0.8vw, 2rem)",
+          "slug": "50"
+        },
+        {
+          "name": "Large",
+          "size": "clamp(2rem, 1.5rem + 1.6vw, 3rem)",
+          "slug": "60"
+        },
+        {
+          "name": "X Large",
+          "size": "clamp(3rem, 2rem + 3vw, 5rem)",
+          "slug": "70"
+        },
+        {
+          "name": "2X Large",
+          "size": "clamp(4rem, 2.5rem + 5vw, 8rem)",
+          "slug": "80"
+        }
+      ],
+      "units": [
+        "px",
+        "rem",
+        "em",
+        "%",
+        "vw",
+        "vh"
+      ]
+    },
+    "typography": {
+      "defaultFontSizes": false,
+      "dropCap": false,
+      "fluid": true,
+      "fontFamilies": [
+        {
+          "fontFamily": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "name": "System Sans",
+          "slug": "system-sans"
+        },
+        {
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace",
+          "name": "System Mono",
+          "slug": "system-mono"
+        }
+      ],
+      "fontSizes": [
+        {
+          "name": "Small",
+          "size": "0.875rem",
+          "slug": "small"
+        },
+        {
+          "name": "Medium",
+          "size": "1rem",
+          "slug": "medium"
+        },
+        {
+          "fluid": {
+            "max": "1.375rem",
+            "min": "1.125rem"
+          },
+          "name": "Large",
+          "size": "1.25rem",
+          "slug": "large"
+        },
+        {
+          "fluid": {
+            "max": "2.5rem",
+            "min": "1.75rem"
+          },
+          "name": "X Large",
+          "size": "2rem",
+          "slug": "x-large"
+        },
+        {
+          "fluid": {
+            "max": "4.5rem",
+            "min": "2.5rem"
+          },
+          "name": "Display",
+          "size": "3.5rem",
+          "slug": "display"
+        }
+      ]
+    },
+    "useRootPaddingAwareAlignments": true
+  },
+  "styles": {
+    "color": {
+      "background": "var:preset|color|base",
+      "text": "var:preset|color|contrast"
+    },
+    "elements": {
+      "button": {
+        "border": {
+          "radius": "0"
+        },
+        "color": {
+          "background": "var:preset|color|contrast",
+          "text": "var:preset|color|base"
+        },
+        "spacing": {
+          "padding": {
+            "bottom": "0.75rem",
+            "left": "1.25rem",
+            "right": "1.25rem",
+            "top": "0.75rem"
+          }
+        },
+        "typography": {
+          "fontSize": "var:preset|font-size|small",
+          "fontWeight": "600"
+        }
+      },
+      "heading": {
+        "typography": {
+          "fontWeight": "600",
+          "lineHeight": "1.1"
+        }
+      },
+      "link": {
+        "color": {
+          "text": "currentColor"
+        },
+        "typography": {
+          "textDecoration": "underline"
+        }
+      }
+    },
+    "spacing": {
+      "blockGap": "var:preset|spacing|40",
+      "padding": {
+        "left": "var:preset|spacing|40",
+        "right": "var:preset|spacing|40"
+      }
+    },
+    "typography": {
+      "fontFamily": "var:preset|font-family|system-sans",
+      "fontSize": "var:preset|font-size|medium",
+      "lineHeight": "1.6"
+    }
+  },
+  "templateParts": [
+    {
+      "area": "header",
+      "name": "header",
+      "title": "Header"
+    },
+    {
+      "area": "footer",
+      "name": "footer",
+      "title": "Footer"
+    }
+  ]
+}

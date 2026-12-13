@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "rounds": [
+    {
+      "title": "Ronda 1",
+      "questions": [
+        "Si César lanzara un producto para recuperar el cabello, ¿cómo se llamaría?",
+        "¿Qué excusa inventaría Tommy para no pagarte lo que te debe?",
+        "¿Qué sería lo peor que podría decir un ginecólogo durante una consulta?",
+        "Si Jorge escribiera un libro de superación personal, ¿cuál sería su título?",
+        "¿Qué tendría que pasar para que Novelo decidiera dejar de tomar para siempre?",
+        "¿Cuál sería el peor eslogan para una funeraria?",
+        "¿Qué frase utilizaría Loria para conquistar a una mujer?",
+        "Si Christian protagonizara una película de anime, ¿cuál sería su nombre y su poder especial?",
+        "¿Qué frase puedes decir tanto en el gimnasio como durante el sexo?",
+        "¿Qué sería lo peor que podría revelar tu mejor amigo durante el discurso de tu boda?"
+      ]
+    },
+    {
+      "title": "Ronda 2",
+      "questions": [
+        "Si Macías perdiera todos sus ahorros en un negocio absurdo, ¿qué estaría vendiendo?",
+        "Si Tommy tuviera una aplicación para pedir dinero prestado, ¿cómo se llamaría?",
+        "¿Cuál sería el peor nombre para una clínica de fertilidad?",
+        "Si Loria contratara a alguien para conseguirle novia, ¿qué requisitos pondría en la vacante?",
+        "Si Preve organizara un campamento de verano para niños, ¿cuál sería su eslogan?",
+        "¿Qué frase puedes decir tanto en una entrevista de trabajo como en un motel?",
+        "Si Adrián escribiera un libro sobre cómo criar a un hijo, ¿cuál sería el título?",
+        "Si César vendiera publicidad en su frente, ¿qué marca sería su primer patrocinador?",
+        "¿Qué sería lo peor que podría decir tu pareja mientras están teniendo sexo?",
+        "¿Qué crees que dirían tus suegros si se te escapa un «sheeee»?"
+      ]
+    },
+    {
+      "title": "Ronda 3",
+      "questions": [
+        "¿Cuál sería la razón más absurda por la que Macías terminaría demandado por uno de sus clientes?",
+        "¿Qué diría Cortés en un anuncio publicitario para promocionar sus servicios como coach de seducción?",
+        "¿Cuál sería el peor nombre para una marca de condones?",
+        "Si Adrián fuera presidente de la Asociación de Padres de Familia, ¿cuál sería su primera propuesta?",
+        "¿Qué tendría que decir una mujer para que Loria le pidiera matrimonio inmediatamente?",
+        "¿Qué sería lo más incómodo que podrías escuchar desde la habitación de tus padres?",
+        "Si Jorge fuera entrenador personal, ¿cuál sería su método revolucionario para bajar de peso?",
+        "Si todos compartieran una cuenta bancaria, ¿cuál sería el primer gasto sospechoso?",
+        "¿Qué frase puedes decir tanto en una peda como en un funeral?",
+        "¿Qué excusa le diría Christian a Sofi por llegar tarde?"
+      ]
+    },
+    {
+      "title": "Ronda 4",
+      "questions": [
+        "Si todos fueran arrestados durante una despedida de soltero, ¿qué diría Quique para defender al grupo?",
+        "Si todos los integrantes del grupo fueran personajes de un videojuego, ¿cuál sería la habilidad especial de Jorge?",
+        "¿Cuál sería el peor superpoder que podrías tener?",
+        "¿Qué tendría que decir Preve para que todos le confiaran el cuidado de sus hijos?",
+        "¿Cuál sería el peor mensaje que podrías mandar accidentalmente al grupo familiar de WhatsApp?",
+        "¿Qué frase puedes decir tanto en una carnicería como en una primera cita?",
+        "Si Jorge tuviera que dar una plática TED, ¿cuál sería el tema?",
+        "¿Cuál sería la peor notificación que podría aparecer en tu celular mientras lo tienes conectado a un proyector?",
+        "¿Cuál sería la peor reseña que podrían dejar sobre ti después de una noche de pasión?",
+        "¿Qué frase haría que te expulsaran inmediatamente de una terapia de pareja?"
+      ]
+    }
+  ]
+}

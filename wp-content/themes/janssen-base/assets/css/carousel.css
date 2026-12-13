@@ -1,0 +1,73 @@
+/* The native figure remains the track, including its overall caption. */
+.wp-block-gallery.has-nested-images.is-style-janssen-carousel {
+	display: block;
+	overflow-x: auto;
+	overscroll-behavior-inline: contain;
+	scroll-snap-type: inline mandatory;
+	white-space: nowrap;
+}
+
+.wp-block-gallery.has-nested-images.is-style-janssen-carousel > figure.wp-block-image:not(#individual-image) {
+	display: inline-flex;
+	width: var(--jb-carousel-item-size, min(100%, 24rem));
+	margin: 0;
+	margin-inline-end: var(--wp--style--unstable-gallery-gap, var(--wp--style--block-gap, 1rem));
+	vertical-align: top;
+	scroll-snap-align: start;
+	white-space: normal;
+}
+
+.wp-block-gallery.has-nested-images.is-style-janssen-carousel > figure.wp-block-image:not(#individual-image):last-of-type {
+	margin-inline-end: 0;
+}
+
+.wp-block-gallery.has-nested-images.is-style-janssen-carousel > .blocks-gallery-caption {
+	position: sticky;
+	inset-inline-start: 0;
+	width: 100%;
+	white-space: normal;
+}
+
+.jb-carousel__controls {
+	display: flex;
+	gap: var(--wp--preset--spacing--30, 0.75rem);
+	align-items: center;
+	justify-content: flex-end;
+	margin-block-start: var(--wp--preset--spacing--30, 0.75rem);
+}
+
+.jb-carousel__controls[hidden] {
+	display: none;
+}
+
+.jb-carousel__controls button {
+	min-width: 44px;
+	min-height: 44px;
+	border: 1px solid currentcolor;
+	background: transparent;
+	color: inherit;
+	font: inherit;
+	cursor: pointer;
+}
+
+.jb-carousel__controls button:disabled {
+	opacity: 0.4;
+	cursor: default;
+}
+
+.jb-carousel :is(button, [data-jb-carousel-track]):focus-visible {
+	outline: 2px solid currentcolor;
+	outline-offset: 3px;
+}
+
+.jb-carousel__controls:dir(rtl) button span {
+	display: inline-block;
+	transform: scaleX(-1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+	.wp-block-gallery.has-nested-images.is-style-janssen-carousel {
+		scroll-behavior: auto;
+	}
+}
